@@ -10,6 +10,8 @@ report bytes or gate verdicts (regenerate baselines / expect verdict changes acr
 
 ## Unreleased
 
+- Version alignment with the 0.44.1 family patch (the rust and swift floor lanes and the swift no-execution fix). No behaviour change in candor-ts.
+
 ## [0.44.0] — 2026-11-28
 
 - **Declares spec ⟨0.44⟩.** The SPEC §4 `dispatchesOn` clarification matches what candor-ts already does; no behaviour change. Docs and `package.json` name 0.44.
