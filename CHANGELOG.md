@@ -10,6 +10,11 @@ report bytes or gate verdicts (regenerate baselines / expect verdict changes acr
 
 ## Unreleased
 
+## [0.44.2] — 2026-11-30
+
+- Version alignment with the 0.44.2 family patch (the rust R2121 consumer-hedge fix and the swift R2094 floor-hedge fix). No behaviour change in candor-ts.
+
+
 ## [0.44.1] — 2026-11-28
 
 - Version alignment with the 0.44.1 family patch (the rust and swift floor lanes and the swift no-execution fix). No behaviour change in candor-ts.
